@@ -32,5 +32,19 @@
     "services": "Check the church’s current service information, including any temporary changes of venue.",
     "visiting": "Please confirm current access and opening arrangements with the church before visiting.",
     "web": "https://www.achurchnearyou.com/church/11409/"
+  },
+  {
+    "id": "raddington-st-michael",
+    "name": "St Michael’s",
+    "parish": "Raddington",
+    "address": "Raddington, Somerset, TA4 2QW",
+    "description": "A tiny Grade I-listed medieval church tucked away on a hillside in the Brendon Hills. Its tower may date from the 13th century, with a 14th-century nave and 15th-century chancel. With no mains electricity or water, it offers a peaceful retreat in the countryside. Look for the medieval rood screen, the octagonal stone font and the carved roof boss that may represent St Michael or a Green Man. The benefice’s history traces the first written mention of Raddington to a grant of land by King Alfred in 891.",
+    "services": "Worship takes place at St Michael’s. Check the current monthly guide on the Wivey and the Hills Churches website or contact the church before travelling, as published service schedules differ.",
+    "visiting": "The benefice welcomes visitors and describes the church as usually open. Reach it on foot via the fields or footpaths; there is no direct vehicular access. Parking is very limited. Confirm access and opening arrangements locally before visiting.",
+    "web": "https://wiveychurches.org.uk/our-churches/st-michaels-church-history/",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/St_Michael%27s_Church%2C_Raddington_-_geograph.org.uk_-_4757148.jpg/960px-St_Michael%27s_Church%2C_Raddington_-_geograph.org.uk_-_4757148.jpg",
+    "photoCredit": "St Michael's Church, Raddington — Nick Chipchase, Geograph, CC BY-SA 2.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Church%2C_Raddington_-_geograph.org.uk_-_4757148.jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
 ]
