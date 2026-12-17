@@ -1,0 +1,36 @@
+[
+  {
+    "id": "milverton-st-michaels",
+    "name": "St Michael’s",
+    "parish": "Milverton",
+    "address": "St Michael’s Hill, Milverton, TA4 1LR",
+    "description": "A historic church at the heart of Milverton, with a Lady Chapel, carved pew ends and centuries of local history.",
+    "services": "See A Church Near You for the current pattern of worship.",
+    "visiting": "The church's A Church Near You page says it is open to visitors daily. Check locally before travelling.",
+    "web": "https://www.achurchnearyou.com/church/11398/",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/St_Michael%27s%2C_Milverton_-_geograph.org.uk_-_7830887.jpg/960px-St_Michael%27s%2C_Milverton_-_geograph.org.uk_-_7830887.jpg",
+    "photoCredit": "St Michael's, Milverton — Neil Owen, Geograph, CC BY-SA 2.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:St_Michael%27s%2C_Milverton_-_geograph.org.uk_-_7830887.jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "id": "wellington-st-john",
+    "name": "St John the Baptist",
+    "parish": "Wellington",
+    "address": "High Street, Wellington, TA21 8QY",
+    "description": "A parish church in the town of Wellington. Find information about worship and community activities on its church page.",
+    "services": "See A Church Near You for current service times and special events.",
+    "visiting": "Please check the church’s website for visiting arrangements.",
+    "web": "https://www.achurchnearyou.com/church/11407/"
+  },
+  {
+    "id": "wiveliscombe-st-andrew",
+    "name": "St Andrew’s",
+    "parish": "Wiveliscombe",
+    "address": "Church Street, Wiveliscombe, TA4 2LT",
+    "description": "A local church community serving Wiveliscombe and the surrounding area.",
+    "services": "Check the church’s current service information, including any temporary changes of venue.",
+    "visiting": "Please confirm current access and opening arrangements with the church before visiting.",
+    "web": "https://www.achurchnearyou.com/church/11409/"
+  }
+]
